@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Model Card Navigator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>AI Model Card Navigator</h1>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search AI Models..."
+        >
+    </header>
+
+    <main id="modelContainer">
+
+        <div class="card">
+            <h2>VisionNet</h2>
+
+            <p><strong>Purpose:</strong> Image Classification</p>
+
+            <p><strong>Accuracy:</strong> 95%</p>
+
+            <button class="toggleBtn">
+                Show Details
+            </button>
+
+            <div class="details">
+                <p><strong>F1 Score:</strong> 0.93</p>
+                <p><strong>Ethical Considerations:</strong>
+                    Potential bias in image datasets.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>TextMind</h2>
+
+            <p><strong>Purpose:</strong> Sentiment Analysis</p>
+
+            <p><strong>Accuracy:</strong> 91%</p>
+
+            <button class="toggleBtn">
+                Show Details
+            </button>
+
+            <div class="details">
+                <p><strong>F1 Score:</strong> 0.89</p>
+                <p><strong>Ethical Considerations:</strong>
+                    May misinterpret cultural language.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>HealthAI</h2>
+
+            <p><strong>Purpose:</strong> Medical Prediction</p>
+
+            <p><strong>Accuracy:</strong> 97%</p>
+
+            <button class="toggleBtn">
+                Show Details
+            </button>
+
+            <div class="details">
+                <p><strong>F1 Score:</strong> 0.95</p>
+                <p><strong>Ethical Considerations:</strong>
+                    Requires careful handling of patient data.
+                </p>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
